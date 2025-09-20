@@ -1,0 +1,43 @@
+/* Basic RTL responsive styles */
+@font-face {
+  font-family: 'NotoArabicFallback';
+  src: local('Arial');
+}
+:root{--primary:#0b5ed7;--accent:#f2f6ff}
+*{box-sizing:border-box}
+body{font-family: NotoArabicFallback, Arial, sans-serif;margin:0;background:#fff;color:#222;line-height:1.5}
+.container{max-width:1100px;margin:0 auto;padding:20px}
+.site-header{background:#fff;border-bottom:1px solid #eee;position:sticky;top:0;z-index:10}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{width:70px;height:70px;object-fit:contain;background:#eee;border-radius:8px}
+.main-nav{margin-top:10px}
+.main-nav a{margin-left:12px;text-decoration:none;color:#333;font-weight:600}
+.hero{background:linear-gradient(90deg, rgba(11,94,215,0.08), rgba(11,94,215,0.02));padding:30px 0}
+.hero-inner{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.hero-text{flex:1;min-width:260px}
+.hero-text h2{margin:0 0 10px;font-size:28px}
+.hero-image{flex:1;text-align:center}
+.hero-image img{max-width:320px;width:100%;height:auto}
+.cta{margin-top:14px}
+.btn{display:inline-block;padding:10px 18px;border-radius:8px;text-decoration:none}
+.btn.primary{background:var(--primary);color:#fff}
+.btn.ghost{background:transparent;border:2px solid var(--primary);color:var(--primary);margin-right:8px}
+.services{padding:30px 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:14px}
+.card{background:#fff;padding:16px;border-radius:8px;box-shadow:0 6px 18px rgba(10,10,10,0.04)}
+.projects{background:#fafafa;padding:30px 0}
+.project-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.project img{width:100%;height:140px;object-fit:cover;border-radius:6px}
+.about{padding:30px 0}
+.contact{padding:30px 0}
+.contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.contact-card{background:#fff;padding:16px;border-radius:8px;box-shadow:0 6px 18px rgba(10,10,10,0.04)}
+.contact-card form label{display:block;margin-top:8px}
+.contact-card input,.contact-card textarea{width:100%;padding:8px;margin-top:6px;border:1px solid #ddd;border-radius:6px}
+.site-footer{background:#fff;border-top:1px solid #eee;padding:20px;text-align:center;margin-top:20px}
+
+/* responsive tweaks */
+@media (max-width:720px){
+  .hero-inner{flex-direction:column-reverse}
+  .main-nav{display:flex;gap:8px;flex-wrap:wrap}
+}
